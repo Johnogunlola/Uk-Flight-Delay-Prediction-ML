@@ -213,8 +213,6 @@ $$
 
 *(M) = macro-averaged. The result tables report the four tree-based models; Logistic Regression is used as the linear baseline.*
 
-![Model performance comparison](images/fig9_model_performance.png)
-
 ### Comparison with prior work
 
 | Study | Approach | Reported performance |
