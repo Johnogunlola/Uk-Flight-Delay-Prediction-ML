@@ -49,7 +49,8 @@ ML framework comparing LightGBM, XGBoost, CatBoost, Random Forest and Logistic R
 
 **Tech stack.** Python, scikit-learn, LightGBM, XGBoost, CatBoost, SHAP, pandas, NumPy, Matplotlib.
 
-![UK flights per year 2019–2024](images/fig1_total_flights_per_year.png)
+<img width="964" height="479" alt="image" src="https://github.com/user-attachments/assets/5ad7e194-0a72-4040-9049-520b1f97540d" />
+
 *Total flights per year in the UK (2019–2024). Volumes fall sharply in 2020–2021 and recover from 2022.*
 
 ---
@@ -88,6 +89,8 @@ ML framework comparing LightGBM, XGBoost, CatBoost, Random Forest and Logistic R
 - Delay-band shares, i.e. the percentage of flights arriving early, 0–15, 16–30, 31–60, 61–120, 121–180, 181–360 and more than 360 minutes late
 - Cancellation and unmatched-flight percentages
 - Reporting airport and reporting period
+
+<img width="974" height="714" alt="image" src="https://github.com/user-attachments/assets/e729cc82-0012-43c3-84fa-5e22f7aaaa5b" />
 
 **Data preparation**
 
@@ -198,6 +201,8 @@ $$
 | XGBoost | 0.968 | 0.966 | 0.958 | 0.962 | 0.997 | 0.968 | 0.001 |
 | Random Forest | 0.967 | 0.964 | 0.958 | 0.961 | 0.996 | 0.968 | 0.001 |
 
+<img width="1017" height="597" alt="image" src="https://github.com/user-attachments/assets/8ea4dfa2-7206-415c-acc4-a95fc09ab146" />
+
 ### Multi-class classification (delay severity)
 
 | Model | Accuracy | Precision (M) | Recall (M) | F1 (M) | AUC (OvR) |
@@ -242,7 +247,8 @@ These figures are not like-for-like. Monthly airport-level aggregates are less n
 8. **Cancellation intensity and delay composition are the top signals.** SHAP ranks cancellation percentage as the most influential feature, followed by the delay-band variables (short and medium delays).
 9. **Feature effects change by class.** High cancellation rates push predictions toward long-delay outcomes, while the 16–30 minute band matters most in the short-to-medium transition.
 
-![SHAP summary plot](images/fig11_shap_beeswarm.png)
+<img width="782" height="527" alt="image" src="https://github.com/user-attachments/assets/6a4604ca-cba2-4c77-b0ee-0bef4a513035" />
+
 
 ---
 
@@ -250,7 +256,8 @@ These figures are not like-for-like. Monthly airport-level aggregates are less n
 
 The framework is a closed loop that turns predictions into stakeholder actions and learns from outcomes.
 
-![Framework diagram](images/fig12_framework.png)
+<img width="663" height="652" alt="Fig 15 2" src="https://github.com/user-attachments/assets/db3c2851-8bfd-428a-824b-e7ec281f963b" />
+
 
 | Layer | Contents |
 |---|---|
