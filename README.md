@@ -239,7 +239,8 @@ These figures are not like-for-like. Monthly airport-level aggregates are less n
 5. **Volume is not destiny.** Heathrow keeps moderate delays despite very high throughput, which suggests operational efficiency and capacity management matter as much as raw volume.
 6. **Airport hot spots.** Gatwick has the highest average delay among the top ten (about 17.5 min). Bristol, Birmingham, Luton and Gatwick show the highest delay rates (about 0.65–0.68).
 
-![Delay distribution by season](images/fig6_delay_by_season.png)
+<img width="974" height="714" alt="image" src="https://github.com/user-attachments/assets/588e5e48-770c-44c9-ba74-0d820be29519" />
+
 
 ### Model findings
 
@@ -287,36 +288,9 @@ The framework is a closed loop that turns predictions into stakeholder actions a
 - Move from offline evaluation to live implementation in operational ATM settings.
 - Support standardised regulatory frameworks that encourage ethical deployment of AI in ATM.
 
----
-
-## Getting Started
-
-> Update the commands and file names below to match your actual repository.
-
-```bash
-# Clone the repository
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-
-# Create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-```
-
 Core dependencies: `pandas`, `numpy`, `scikit-learn`, `lightgbm`, `xgboost`, `catboost`, `shap`, `imbalanced-learn`, `matplotlib`, `seaborn`, `jupyter`.
 
 **Data:** download the CAA punctuality statistics (link in [Data Sources](#data-sources)) and place the files in `data/raw/`.
-
-**Run:**
-
-```bash
-jupyter notebook notebooks/analysis.ipynb
-```
-
----
 
 ## Repository Structure
 
@@ -349,7 +323,7 @@ Prevention in Air Traffic Management," [Conference/Journal name], [Year].
 ```
 
 ```bibtex
-@inproceedings{ogunlola_flight_delay_atm,
+inproceedings{ogunlola_flight_delay_atm,
   author    = {Ogunlola, John Olalere and Ojo, Olayinka Anthony and Akande, Afeez Oluwaseun and Samuel, Daniel Ndifreke and Adesola, Adedeji Edward},
   title     = {{AI-Driven Flight Delay Prediction: A Strategic Framework for Mitigation and Prevention in Air Traffic Management}},
   booktitle = {[Conference name]},
