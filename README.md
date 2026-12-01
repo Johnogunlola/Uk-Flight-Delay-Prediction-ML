@@ -90,7 +90,6 @@ ML framework comparing LightGBM, XGBoost, CatBoost, Random Forest and Logistic R
 - Cancellation and unmatched-flight percentages
 - Reporting airport and reporting period
 
-<img width="974" height="714" alt="image" src="https://github.com/user-attachments/assets/e729cc82-0012-43c3-84fa-5e22f7aaaa5b" />
 
 **Data preparation**
 
